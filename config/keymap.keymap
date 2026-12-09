@@ -15,13 +15,18 @@
         };
 
         Lang_en {
-            bindings = <&kp LANG1>;
+            bindings = <&kp LANG_HIRAGANA>;
             key-positions = <28 27>;
         };
 
         Lang_jp {
-            bindings = <&kp LANG2>;
+            bindings = <&kp LANGUAGE_1>;
             key-positions = <19 20>;
+        };
+
+        esc {
+            bindings = <&kp ESCAPE>;
+            key-positions = <13 14>;
         };
     };
 
