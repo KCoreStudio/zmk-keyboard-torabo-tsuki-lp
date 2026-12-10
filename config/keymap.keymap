@@ -72,7 +72,7 @@
 &trans  &kp F1   &kp F2   &kp F3                &kp F4                &kp F5                          &none   &kp LG(W)             &kp UP_ARROW  &kp RG(RS(T))          &kp HOME       &trans
 &trans  &kp F6   &kp F7   &kp F8                &kp F9                &kp F10         &trans  &trans  &none   &kp LEFT              &kp DOWN      &kp RIGHT              &kp PG_UP      &trans
 &trans  &kp F11  &kp F12  &out OUT_USB          &out OUT_BLE          &bt BT_NXT      &trans  &trans  &none   &kp LG(LEFT_BRACKET)  &none         &kp RG(RIGHT_BRACKET)  &kp PAGE_DOWN  &trans
-&trans  &trans   &trans   &kp LS(LG(NUMBER_3))  &kp LG(LS(NUMBER_4))  &kp LS(LG(N5))  &trans  &trans  &trans  &trans                &trans        &trans                 &kp END        &trans
+&trans  &trans   &mo 6    &kp LS(LG(NUMBER_3))  &kp LG(LS(NUMBER_4))  &kp LS(LG(N5))  &trans  &trans  &trans  &trans                &trans        &trans                 &kp END        &trans
             >;
         };
 
