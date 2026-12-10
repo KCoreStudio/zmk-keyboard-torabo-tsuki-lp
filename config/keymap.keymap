@@ -30,6 +30,16 @@
             bindings = <&kp ESCAPE>;
             key-positions = <13 14>;
         };
+
+        mouse {
+            bindings = <&mo 4>;
+            key-positions = <26 27>;
+        };
+
+        right_click {
+            bindings = <&mkp RCLK>;
+            key-positions = <36 35>;
+        };
     };
 
     keymap {
