@@ -38,7 +38,12 @@
 
         right_click {
             bindings = <&mkp RCLK>;
-            key-positions = <36 35>;
+            key-positions = <36 37>;
+        };
+
+        scroll {
+            bindings = <&msc MOVE_Y(20)>;
+            key-positions = <35 36>;
         };
     };
 
