@@ -28,3 +28,22 @@
 &zip_temp_layer {
     require-prior-idle-ms = <500>;
 };
+
+/* マウスレイヤー（layer_4）のクリック用コンボ */
+/ {
+    combos {
+        compatible = "zmk,combos";
+
+        right_click {
+            bindings = <&mkp RCLK>;
+            key-positions = <35 36>;
+            layers = <4>;
+        };
+
+        middle_click {
+            bindings = <&mkp MCLK>;
+            key-positions = <34 36>;
+            layers = <4>;
+        };
+    };
+};
