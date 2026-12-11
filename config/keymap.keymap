@@ -55,11 +55,11 @@
 
         layer_2 {
             bindings = <
-&trans  &trans   &trans   &trans  &trans  &trans                        &trans        &trans        &trans        &trans        &trans     &trans
-&trans  &kp F1   &kp F2   &kp F3  &kp F4  &kp F5                        &kp N7        &kp N8        &kp N9        &kp PLUS      &kp MINUS  &trans
-&trans  &kp F6   &kp F7   &kp F8  &kp F9  &kp F10    &none  &trans      &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp ASTERISK  &kp SLASH  &trans
-&trans  &kp F11  &kp F12  &trans  &none   &kp LG(H)  &none  &trans      &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp EQUAL     &none      &trans
-&trans  &none    &none    &none   &none   &none      &none  &kp PERIOD  &kp N0        &none         &trans        &none         &none      &trans
+&trans  &trans   &trans   &trans  &trans            &trans                        &trans        &trans        &trans        &trans        &trans     &trans
+&trans  &kp F1   &kp F2   &kp F3  &kp F4            &kp F5                        &kp N7        &kp N8        &kp N9        &kp PLUS      &kp MINUS  &trans
+&trans  &kp F6   &kp F7   &kp F8  &kp F9            &kp F10    &none  &trans      &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp ASTERISK  &kp SLASH  &trans
+&trans  &kp F11  &kp F12  &trans  &kp LG(UP_ARROW)  &kp LG(H)  &none  &trans      &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp EQUAL     &none      &trans
+&trans  &none    &none    &none   &none             &none      &none  &kp PERIOD  &kp N0        &none         &trans        &none         &none      &trans
             >;
         };
 
