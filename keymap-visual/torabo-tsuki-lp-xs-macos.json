@@ -11,7 +11,7 @@
       "path": "config/keymap.keymap、boards/shields/torabo_tsuki_lp/torabo_tsuki_lp.keymap"
     },
     "osSource": "Cmd+W・Cmd+Shift+T・Cmd+[ / Cmd+]・Cmd+Shift+3/4/5（macOS のスクリーンショット）など、macOS 固有のショートカットが割り当てられているため macOS と推定。LANG1/LANG2 は macOS の かな/英数 として解釈",
-    "layoutSource": "sekigon-gonnoc/torabo-tsuki-lp の XS 基板の設計データ（pcb/XS-size/torabo-tsuki-lp-XS.kicad_pcb）のスイッチ座標を 17mm=1u で換算し、ファームウェアの physical_layout_s（S サイズ）と同じ配置であることを確認して、その座標を使用。XS のスイッチ数は 42（ビルドガイド）。トラックボール側（右）で切り離される2キー（S配置の 1035,350 と 1150,300）は、ビルドガイドの基板写真と、キーマップで該当位置が全レイヤー &none であることから描画対象外とした。右トラックボールは、キーマップの &none の配置と本人がポインティングデバイスを右手側で使うことから判断",
+    "layoutSource": "sekigon-gonnoc/torabo-tsuki-lp の XS 基板の設計データ（pcb/XS-size/torabo-tsuki-lp-XS.kicad_pcb）のスイッチ座標を 17mm=1u で換算し、ファームウェアの physical_layout_s（S サイズ）と同じ配置であることを確認して、その座標を使用。XS のスイッチ数は 42（ビルドガイド）。トラックボール側（右）で切り離される2キー（S配置の 1035,350 と 1150,300）は、ビルドガイドの基板写真と、キーマップで該当位置が全レイヤー &none であることから描画対象外とした。右トラックボールは、キーマップで切り離される2キーの位置が &none になっていることから判断",
     "spec": "キーマップ可視化 デザインルール v0.5 Draft"
   },
   "layers": [
