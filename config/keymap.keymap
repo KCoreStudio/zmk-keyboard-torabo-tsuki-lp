@@ -22,11 +22,6 @@
             key-positions = <13 14>;
         };
 
-        right_click {
-            bindings = <&mkp RCLK>;
-            key-positions = <36 37>;
-        };
-
         Scroll {
             bindings = <&mo 5>;
             key-positions = <35 34>;
