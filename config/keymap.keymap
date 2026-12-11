@@ -32,13 +32,13 @@
         right_click {
             bindings = <&mkp RCLK>;
             key-positions = <35 36>;
-            layers = <0 4>;
+            layers = <4>;
         };
 
         middle_click {
             bindings = <&mkp MCLK>;
             key-positions = <34 36>;
-            layers = <0 4>;
+            layers = <4>;
         };
     };
 
