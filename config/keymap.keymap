@@ -35,7 +35,7 @@
 
         Scroll {
             bindings = <&mo 5>;
-            key-positions = <35 36>;
+            key-positions = <35 34>;
             layers = <0 4>;
             require-prior-idle-ms = <150>;
         };
