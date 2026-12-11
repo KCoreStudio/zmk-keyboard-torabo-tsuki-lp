@@ -1,15 +1,17 @@
 
 #include "../../../config/keymap.keymap"
 
+/* Mod-Tapでの反応の改善 */
 &mt {
     flavor = "tap-preferred";
     tapping-term-ms = <250>;
 };
 
+/* AMLの設定 */
 &pointing_listener {
     input-processors = <
         &zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)
-        &zip_temp_layer 4 3000
+        &zip_temp_layer 4 3000 /* レイヤーナンバーと戻る時間 (1秒=10000) */
     >;
 };
 
