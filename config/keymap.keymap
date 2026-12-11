@@ -4,6 +4,10 @@
 #include <dt-bindings/zmk/pointing.h>
 
 /* ▼ ここから追加 ▼ */
+&mt {
+    flavor = "tap-preferred";
+    tapping-term-ms = <250>;
+};
 /* ▲ ここまで追加 ▲ */
 
 / {
