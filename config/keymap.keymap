@@ -38,8 +38,8 @@
             key-positions = <36 37>;
         };
 
-        scroll {
-            bindings = <&msc MOVE_Y(20)>;
+        Scroll {
+            bindings = <&mo 5>;
             key-positions = <35 36>;
         };
     };
