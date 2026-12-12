@@ -7,7 +7,7 @@
     "hostLayout": "US",
     "source": {
       "repo": "github.com/KCoreStudio/zmk-keyboard-torabo-tsuki-lp",
-      "commit": "5cd9cfb",
+      "commit": "de78556",
       "path": "config/keymap.keymap、boards/shields/torabo_tsuki_lp/torabo_tsuki_lp.keymap"
     },
     "osSource": "Cmd+W・Cmd+Shift+T・Cmd+[ / Cmd+]・Cmd+Shift+3/4/5（macOS のスクリーンショット）など、macOS 固有のショートカットが割り当てられているため macOS と推定。LANG1/LANG2 は macOS の かな/英数 として解釈",
@@ -104,7 +104,8 @@
       "base": "A",
       "cells": {
         "l2": "F6"
-      }
+      },
+      "hold": "Ctrl"
     },
     {
       "id": "S",
@@ -443,7 +444,11 @@
       "ry": 470,
       "base": "Enter",
       "cells": {
-        "l2": "."
+        "l2": ".",
+        "l1": {
+          "text": "iPhoneミラーリングのホーム画面",
+          "short": "ホーム"
+        }
       }
     },
     {
@@ -459,7 +464,11 @@
         "via": "hold"
       },
       "cells": {
-        "l2": "0"
+        "l2": "0",
+        "l1": {
+          "text": "iPhoneミラーリングのAppスイッチャー",
+          "short": "App切替"
+        }
       }
     },
     {
@@ -538,8 +547,8 @@
   "notes": [
     "トラックボールを動かすと[[l4]]になり、しばらく動かさないと元に戻る。",
     "[[l5:in]]にいる間、トラックボールは縦スクロールになり、横の動きは無視される。",
-    "[[l1:in]]では、セルのないキーは Z を除いて何も入力せず、/ の長押し（Shift）も働かない。",
-    "[[l2:in]]では、セルのないキーは C・V・B を除いて何も入力せず、Z と / の長押し（Shift）も働かない。",
+    "[[l1:in]]では、セルのないキーは Z を除いて何も入力せず、A の長押し（Ctrl）と / の長押し（Shift）も働かない。",
+    "[[l2:in]]では、セルのないキーは C・V・B を除いて何も入力せず、A の長押し（Ctrl）と Z・/ の長押し（Shift）も働かない。",
     "[[l3:in]]では、右手のセルのない英字キーと左手の親指段のキーは何も入力せず、/ の長押し（Shift）も働かない。",
     "[[l6:in]]では、セルのないキーは layer_1 の出力のままになる。"
   ]
