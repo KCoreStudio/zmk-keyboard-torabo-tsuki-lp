@@ -4,6 +4,40 @@
 #include <dt-bindings/zmk/pointing.h>
 
 / {
+    macros {
+        // Select BT profile N and disconnect every other profile,
+        // so only the host in use shows the keyboard as connected.
+        bt_sel0: bt_sel0 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>, <&bt BT_DISC 3>, <&bt BT_DISC 4>;
+        };
+
+        bt_sel1: bt_sel1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 1>, <&bt BT_DISC 0>, <&bt BT_DISC 2>, <&bt BT_DISC 3>, <&bt BT_DISC 4>;
+        };
+
+        bt_sel2: bt_sel2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 2>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 3>, <&bt BT_DISC 4>;
+        };
+
+        bt_sel3: bt_sel3 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 3>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>, <&bt BT_DISC 4>;
+        };
+
+        bt_sel4: bt_sel4 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 4>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>, <&bt BT_DISC 3>;
+        };
+    };
+
     combos {
         compatible = "zmk,combos";
 
@@ -96,8 +130,8 @@
         layer_6 {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                  &trans        &trans        &trans        &trans        &trans        &trans
-&trans  &trans  &trans  &trans  &trans  &trans                  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans        &trans        &trans        &bt BT_PRV    &bt BT_NXT    &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &bt_sel0      &bt_sel1      &bt_sel2      &bt_sel3      &bt_sel4      &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans        &trans        &trans        &none         &none         &trans
 &trans  &trans  &trans  &none   &trans  &trans  &trans  &trans  &trans        &trans        &trans        &trans        &trans        &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans        &trans        &trans        &trans        &bt BT_CLR    &trans
             >;

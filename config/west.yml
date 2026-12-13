@@ -13,9 +13,6 @@ manifest:
       remote: sekigon-gonnoc
       import: west.yml
       revision: v0.2
-    - name: zmk-feature-status-led
-      remote: sekigon-gonnoc
-      revision: main
     - name: zmk-driver-paw3222
       remote: sekigon-gonnoc
       revision: torabo-tsuki
