@@ -46,15 +46,14 @@
             layers = <4>;
         };
 
-        /* 左側の右クリック FとGの同時押し
+        /* 左側の右クリック FとGの同時押し */
         right_click_left {
             bindings = <&mkp RCLK>;
             key-positions = <28 29>;
             layers = <4>;
         };
 
-
-        /* 左側のスクロールトリガー SとDの同時押し
+        /* 左側のスクロールトリガー SとDの同時押し */
         Scroll_left {
             bindings = <&mo 5>;
             key-positions = <26 27>;
