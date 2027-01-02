@@ -112,9 +112,9 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans     &trans
 &trans  &trans  &trans  &trans  &trans  &trans                     &trans  &trans  &trans  &trans  &trans     &trans
-&trans  &trans  &trans  &trans  &trans  &mkp LCLK  &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &trans
+&trans  &trans  &trans  &trans  &trans  &trans     &trans  &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &trans
 &trans  &trans  &trans  &trans  &trans  &trans     &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans
-&trans  &trans  &trans  &trans  &trans  &trans     &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans
+&trans  &trans  &trans  &mkp LCLK  &trans  &trans     &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans
             >;
         };
 
